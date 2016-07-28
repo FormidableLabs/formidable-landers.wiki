@@ -8,3 +8,7 @@
 | Radium | [FormidableLabs/radium](https://github.com/FormidableLabs/radium) | http://formidable.com/open-source/radium/ |
 | Spectacle | [FormidableLabs/spectacle](https://github.com/FormidableLabs/spectacle) | http://formidable.com/open-source/spectacle/ |
 | Victory | [FormidableLabs/victory](https://github.com/FormidableLabs/victory) | http://formidable.com/open-source/victory |
+
+#### Notes
+- All projects with landers are built with React
+- Project landers use [Builder](https://github.com/FormidableLabs/builder) with the [builder-docs-archetype](https://github.com/FormidableLabs/builder-docs-archetype)
