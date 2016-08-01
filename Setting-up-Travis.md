@@ -35,4 +35,6 @@ Deploying with Travis CI means any updates to the `master` branch to be automati
 
 5. Make sure `deploy.sh` is executable for Travis: `chmod a+x deploy.sh`
 
-6. Commit `deploy_static.pem.enc`, `.travis.yml`, and `deploy.sh`. **Do not commit `deploy_static.pem`, the secret key to our beautiful website!**
+6. Commit `deploy_static.pem.enc`, `.travis.yml`, and `deploy.sh`. 
+
+7. Delete `deploy_static.pem`. **Do not commit `deploy_static.pem`, the secret key to our beautiful website!**
