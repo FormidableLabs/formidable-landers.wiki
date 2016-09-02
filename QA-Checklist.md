@@ -1,8 +1,6 @@
 ## Visual Checks
 
-Browsers are not made the same way, so there is no expectation for each page to match pixel-perfectly across each browser. 
-
-However, each page should retain a beautiful user experience. Nothing should look broken.
+Browsers are not made the same way, so there is no expectation for each page to match pixel-perfectly across each browser. However, each page should retain a **beautiful user experience** cross-browser. Nothing should look broken.
 
 Before deploying, please visit your changes in different browsers on both desktop and mobile (our two most popular device categories). 
 
