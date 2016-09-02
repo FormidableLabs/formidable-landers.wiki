@@ -1,4 +1,4 @@
-## Visual QA Checklist
+## Visual Checks
 
 Browsers are not made the same way, so there is no expectation for each page to match pixel-perfectly across each browser. 
 
