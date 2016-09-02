@@ -1,3 +1,9 @@
+## Automated Checks
+
+The `builder-docs-archetype` has some test infrastructure set up already. Each project needs to add its own functional tests.
+
+Travis CI should always be passing before deploying. 
+
 ## Visual Checks
 
 Browsers are not made the same way, so there is no expectation for each page to match pixel-perfectly across each browser. However, each page should retain a **beautiful user experience** cross-browser. Nothing should look broken.
