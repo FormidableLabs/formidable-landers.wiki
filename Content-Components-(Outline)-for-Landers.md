@@ -1,12 +1,11 @@
 # Content Components for Formidable Landers
 
-## Flagship Projects
-*Includes Victory, Spectacle, Radium, and Builder*
+## Notes
+* All flagship projects have their own branding, while non-flagship OSS follows a set template
+* All projects have a header with links to Docs, About, Issues, Source Code (and prominent Formidable branding)
+* All projects have a footer with links to Careers and Contact pages, also with prominent Formidable branding.
 
-Flagship projects have slightly more content, and have their own individual product brand and design.
-
-All flagship projects include the universal nav and footer.
-
+## Structure
 ### Home
 
 * Logo/Title
@@ -43,43 +42,6 @@ This can be a installation walkthrough or a tutorial, the more detailed the bett
 * Showcase if applicable
 
 * Blurb about the project
-
-* Link to contributors page in Github
-
-* Blurb about Formidable
-
-## General Open Source Projects
-
-Non-flagship projects follow a design template to keep things quick and easy when booting up a new docs site for an emerging project.
-
-All non-flagship projects include the universal nav and footer.
-
-### Home
-
-* Logo/Title
-
-* Tagline
-
-* ```npm install```
-
-* Feature List (why use this over other offerings? value adds)
-
-* Prominent link to docs/getting started
-
-### Docs
-
-Docs can all live on a single page if they are short enough for that to make sense.
-
-* Getting Started Guide or Install Guide
-This can be a installation walkthrough or a tutorial, the more detailed the better.
-
-* Contributing (either a page in the docs site or a link to a contributing file in the repo)
-
-* API docs/feature docs (can be split into sub-sections if lengthy)
-
-### About
-
-* Short blurb about the project
 
 * Link to contributors page in Github
 
