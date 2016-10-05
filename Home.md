@@ -23,8 +23,8 @@ Quick terminology:
 ### Requirements
 1. The dox site must stay in sync with `/docs` folder (that lives in the GitHub repository’s source).
 2. All dox should have the same [content structure][] (with slight modifications between flagship and non-flagship projects). 
-3. All dox should have a [consistently branded header and footer]() with Formidable logos in them.  
-4. All non-flagship dox should follow the [Formidable brand guidelines]() (fonts, colors, spacey-ness, etc.).
+3. All dox should have a [consistently branded header and footer][] with Formidable logos in them.  
+4. All non-flagship dox should follow the [Formidable brand guidelines][] (fonts, colors, spacey-ness, etc.).
 
 #### Highly Recommended
 - All dox should be deployed to formidable.com/open-source/project-x for easiest tracking on Google Analytics.
@@ -34,7 +34,7 @@ Quick terminology:
 
 ### Solution 
 
-Aside from the lander, the content for each dox site is generated directly from `/docs` through the use of [`ecology`], or `markdown-it`, depending on whether component playground is needed or not. The expectation is that the `/docs` will update frequently, whereas the lander will not. 
+Aside from the lander, the content for each dox site is generated directly from `/docs` through the use of [`ecology`][], or `markdown-it`, depending on whether component playground is needed or not. The expectation is that the `/docs` will update frequently, whereas the lander will not. 
 
 #### How are the sites deployed?
 
