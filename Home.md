@@ -23,11 +23,11 @@ Quick terminology:
 ### Requirements
 1. The dox site must stay in sync with `/docs` folder (that lives in the GitHub repository’s source).
 2. All dox should have the same [content structure][] (with slight modifications between flagship and non-flagship projects). 
-3. All dox should have a consistently branded header and footer with Formidable logos in them.  
-4. All non-flagship dox should follow the Formidable brand guidelines (fonts, colors, spacey-ness, etc.).
+3. All dox should have a [consistently branded header and footer]() with Formidable logos in them.  
+4. All non-flagship dox should follow the [Formidable brand guidelines]() (fonts, colors, spacey-ness, etc.).
 
 #### Highly Recommended
-- All dox should be deployed to formidable.com/open-source/proejct-x for easiest tracking on Google Analytics.
+- All dox should be deployed to formidable.com/open-source/project-x for easiest tracking on Google Analytics.
 
 #### Questionable
 - The site must be able to run locally offline. For example, a user should be able to run `npm install project-x` and then run `npm run dox` to see the same dox site that’s live at formidable.com/open-source/project-x.
@@ -67,3 +67,5 @@ Travis uses encrypted environment variables to access `formidable.com/open-sourc
 [`build-static`]: https://github.com/FormidableLabs/builder-docs-archetype/blob/master/package.json#L15
 [Travis]: https://travis-ci.org/profile/FormidableLabs
 [`builder-docs-archetype`]: https://github.com/FormidableLabs/builder-docs-archetype
+[consistently branded header and footer]: https://github.com/FormidableLabs/formidable-landers/tree/master/src/components
+[Formidable brand guidelines]: https://github.com/FormidableLabs/brand/blob/master/Formidable_BrandGuidelinesX.pdf
