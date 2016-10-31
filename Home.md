@@ -4,6 +4,19 @@ Our goal is consistent branding and wording across all of our visible projects. 
 
 Stay up to date with issue tracking on [waffle.io][].
 
+## Sites
+
+| Docs | Repo | Site | 
+| --- | --- | --- |
+| builder | [builder-docs](https://github.com/FormidableLabs/builder-docs) | [/open-source/builder](https://formidable.com/open-source/builder/) |
+| component-playground | [component-playground-docs](https://github.com/FormidableLabs/component-playground-docs) | [/open-source/component-playground](https://formidable.com/open-source/component-playground/) |
+| formidable-charts | [formidable-charts-docs](https://github.com/FormidableLabs/formidable-charts-docs) | [/open-source/formidable-charts](https://formidable.com/open-source/formidable-charts/) |
+| formidable-playbook | [formidable-playbook-docs](https://github.com/FormidableLabs/formidable-playbook-docs) | [/open-source/formidable-playbook](https://formidable.com/open-source/playbook/) |
+| radium | [radium-docs](https://github.com/FormidableLabs/radium-docs) | [/open-source/radium](https://formidable.com/open-source/radium/) |
+| spectacle | [spectacle-docs](https://github.com/FormidableLabs/spectacle-docs) | [/open-source/spectacle](https://formidable.com/open-source/spectacle/) |
+| spectacle-editor | [spectacle-editor-docs](https://github.com/FormidableLabs/spectacle-editor-docs) | [/open-source/spectacle-editor](https://formidable.com/open-source/spectacle-editor/) |
+| victory | [victory-docs](https://github.com/FormidableLabs/victory-docs) | [/open-source/victory](https://formidable.com/open-source/victory/) |
+
 ## Problem
 
 Quick terminology: 
