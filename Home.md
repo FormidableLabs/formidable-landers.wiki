@@ -13,9 +13,11 @@ Stay up to date with issue tracking on [waffle.io][].
 | formidable-charts | [formidable-charts-docs][] | [/open-source/formidable-charts][] | [formidable-charts-docs](https://www.npmjs.com/package/formidable-charts-docs) |
 | formidable-playbook | [formidable-playbook-docs][] | [/open-source/playbook][] | [formidable-playbook-docs](https://www.npmjs.com/package/formidable-playbook-docs) |
 | radium | [radium-docs][] | [/open-source/radium][] | [radium-docs](https://www.npmjs.com/package/radium-docs) |
-| spectacle | [spectacle-docs][]| [/open-source/spectacle][] | [formidable-spectacle-docs](https://www.npmjs.com/package/formidable-spectacle-docs) |
+| spectacle | [spectacle-docs][]| [/open-source/spectacle][] | *[formidable-spectacle-docs](https://www.npmjs.com/package/formidable-spectacle-docs) |
 | spectacle-editor | [spectacle-editor-docs][] | [/open-source/spectacle-editor][] | [spectacle-editor-docs](https://www.npmjs.com/package/spectacle-editor-docs) |
 | victory | [victory-docs][] | [/open-source/victory][] | [victory-docs](https://www.npmjs.com/package/victory-docs) |
+
+* Name differs between npm package and github repository
 
 [builder-docs]: https://github.com/FormidableLabs/builder-docs
 [/open-source/builder]: https://formidable.com/open-source/builder/
