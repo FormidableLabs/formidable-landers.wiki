@@ -6,7 +6,7 @@ Stay up to date with issue tracking on [waffle.io][].
 
 ## Sites
 
-| Docs | Repo | Site | 
+| Docs | :octocat: Repo | Site | 
 | --- | --- | --- |
 | builder | [builder-docs](https://github.com/FormidableLabs/builder-docs) | [/open-source/builder](https://formidable.com/open-source/builder/) |
 | component-playground | [component-playground-docs](https://github.com/FormidableLabs/component-playground-docs) | [/open-source/component-playground](https://formidable.com/open-source/component-playground/) |
