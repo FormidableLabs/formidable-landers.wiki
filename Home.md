@@ -17,7 +17,7 @@ Stay up to date with issue tracking on [waffle.io][].
 | spectacle-editor | [spectacle-editor-docs][] | [/open-source/spectacle-editor][] | [spectacle-editor-docs](https://www.npmjs.com/package/spectacle-editor-docs) |
 | victory | [victory-docs][] | [/open-source/victory][] | [victory-docs](https://www.npmjs.com/package/victory-docs) |
 
-* Name differs between npm package and github repository
+*Name differs between npm package and github repository
 
 [builder-docs]: https://github.com/FormidableLabs/builder-docs
 [/open-source/builder]: https://formidable.com/open-source/builder/
