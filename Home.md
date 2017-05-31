@@ -85,12 +85,6 @@ Before building the dox site, `project-x-docs` pulls down the latest `master`, i
   "update-project": "npm update project-x"
 ```
 
-Each `*-docs` repo is also hooked up to [Travis][]. After running tests, Travis will build the dox site using the [`build-static`][] command, which you can see in [`builder-docs-archetype`][], or by typing `builder run` in the terminal. Running `build-static` will clean any existing build, update the project, run the static site generator in webpack, and finally copy any static assets that don’t need to be run through webpack.
-
-Travis uses encrypted environment variables to access `formidable.com/open-source` and runs a deploy script (`deploy.sh`), which will secure copy the `/build` folder it created and rename the folder to the appropriate project name.
-
-**Travis will automatically deploy a new version of the dox site on any push to the `master` branch of the `*-docs` repo.**
-
 
 [`ecology`]: https://github.com/FormidableLabs/ecology
 [waffle.io]: https://waffle.io/FormidableLabs/formidable-landers/join
