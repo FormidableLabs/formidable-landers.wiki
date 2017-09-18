@@ -4,7 +4,7 @@ Our goal is consistent branding and wording across all of our visible projects. 
 
   👉 [How do I use `<Header>` and `<Footer>` components?](https://github.com/FormidableLabs/formidable-landers/wiki/Install-and-Usage)
 
-  👉 [How do I deploy my project?](https://github.com/FormidableLabs/formidable-landers/wiki/deploy)
+  👉 [How do I deploy my project's docs site?](https://github.com/FormidableLabs/formidable-landers/wiki/deploy)
 
 ## Problem
 
