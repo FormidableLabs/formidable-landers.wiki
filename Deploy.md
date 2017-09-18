@@ -2,14 +2,16 @@
 
 0. Make sure the dependency on the open source project (e.g. `project-x`) is pinned to a specific version (instead of `"project-x": "*"`, which it may have been previously). 
 
-1. Make sure the static build is working correctly by testing it locally:
+1. **Check the static build** is working correctly:
     ```sh
-    builder run build-static # Builds site to static HTML/JS in `/build`
-  
-    builder concurrent server-static open-static # Open the static build in your browser
+    # Build the static HTML/JS files to the `/build` directory
+    builder run build-static 
+    
+    builder concurrent server-static open-static 
     ```
+    Open your browser to [http://0.0.0.0:8080](http://0.0.0.0:8080) to test it locally.
 
-2. Update the version of the docs site (e.g. `project-x-docs`) and publish it to npm.
+2. **Publish a new version of the docs site** (e.g. `project-x-docs`) to npm.
 
     Versioning Notes
 
@@ -19,4 +21,5 @@
     - **Minor**: Add a new page, change styles.
     - **Major**: Rearchitect how the lander works, remove pages, or something else huge.
 
-3. Create a new pull request in [formidable.com-aws](github.com/FormidableLabs/formidable.com-aws) pointing to the new version of the docs site (e.g. `project-x-docs`) in the dependencies and then [just read the instructions!](https://github.com/FormidableLabs/formidable.com-aws#formidablecom---aws)
+3. **Create a new pull request in [formidable.com-aws](github.com/FormidableLabs/formidable.com-aws)** that points to the new version of the docs site (e.g. `project-x-docs`) in the dependencies 
+   ...and then [just read the instructions!](https://github.com/FormidableLabs/formidable.com-aws#formidablecom---aws)
