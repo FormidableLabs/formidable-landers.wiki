@@ -1,5 +1,5 @@
 - [Welcome](https://github.com/FormidableLabs/formidable-landers/wiki)
-- [Install and Using `formidable-landers` Header and Footer components](https://github.com/FormidableLabs/formidable-landers/wiki/Install-and-Usage)
+- [Install and Usage](https://github.com/FormidableLabs/formidable-landers/wiki/Install-and-Usage)
 - [All of our OSS landers](https://github.com/FormidableLabs/formidable-landers/wiki/Our-OSS-Landers)
 
 **Writing**
