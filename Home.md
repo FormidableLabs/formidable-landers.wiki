@@ -36,23 +36,6 @@ Quick terminology:
 
 Aside from the lander, the content for each dox site is generated directly from `/docs` through the use of [`ecology`][], or `markdown-it`, depending on whether component playground is needed or not. The expectation is that the `/docs` will update frequently, whereas the lander will not. 
 
-#### How are the sites deployed?
-
-Each `*-docs` repo has a dependency on the latest `master` of the open source project. 
-
-```.json
-"name": "project-x-docs",
-"dependencies": {
-  "project-x": "FormidableLabs/project-x"
-``` 
-
-Before building the dox site, `project-x-docs` pulls down the latest `master`, including any updates to `/docs`, using [`npm update`][].
-```.json
-"name": "project-x-docs",
-"scripts": {
-  "update-project": "npm update project-x"
-```
-
 
 [`ecology`]: https://github.com/FormidableLabs/ecology
 [waffle.io]: https://waffle.io/FormidableLabs/formidable-landers/join
