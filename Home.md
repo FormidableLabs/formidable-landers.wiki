@@ -1,8 +1,10 @@
 Welcome to the HQ of maintaining our visible open source projects. Our issues capture the planning process for their landing pages.
 
-Our goal is consistent branding and wording across all of our visible projects. For example, they should all have the same header and footer.
+Our goal is consistent branding and wording across all of our visible projects. For example, they should all have the same header and footer. See the issues across all the docs sites on [waffle.io][].
 
-Stay up to date with issue tracking on [waffle.io][].
+  👉 [How do I use `<Header>` and `<Footer>` components?](https://github.com/FormidableLabs/formidable-landers/wiki/Install-and-Usage)
+
+  👉 [How do I deploy my project?](https://github.com/FormidableLabs/formidable-landers/wiki/deploy)
 
 ## Problem
 
