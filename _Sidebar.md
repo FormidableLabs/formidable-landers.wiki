@@ -7,5 +7,5 @@
 - [Best practices for writing markdown](https://github.com/FormidableLabs/formidable-landers/wiki/Best-Practices-for-Writing-.md)
 
 **Deploying**
-- [Setting up Travis](https://github.com/FormidableLabs/formidable-landers/wiki/Setting-up-Travis)
+- [How to Deploy](https://github.com/FormidableLabs/formidable-landers/wiki/deploy)
 - [QA Checklist](https://github.com/FormidableLabs/formidable-landers/wiki/QA-Checklist)
